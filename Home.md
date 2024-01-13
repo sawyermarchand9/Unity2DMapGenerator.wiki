@@ -4,4 +4,4 @@ The Map Generator serves as a Unity2D Extension that is utilized for the product
 
 This project was established to facilitate the swift development of prototypes and provide users with a foundational starting point.
 
-![map-generator-tool](https://github.com/sawyermarchand9/Unity2DMapGenerator/assets/22083868/733c3fff-b705-453c-9e35-d1c673c4b86f)
+![map-generator-tool](https://github.com/sawyermarchand9/Unity2DMapGenerator/assets/22083868/c391a3e9-220f-4f0e-8b23-1588580db939)
